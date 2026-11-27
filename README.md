@@ -50,8 +50,14 @@ To run the notebooks, you need to install the following libraries:
 
 You can install the required libraries using the following command:
 ```bash
-pip install numpy pandas matplotlib tensorflow torch
+python -m pip install jupyter numpy pandas matplotlib tensorflow torch
+```
 
+Run `jupyter notebook` from the cloned repository and open the available notebooks. Check individual notebook imports before running them.
+
+## Documented repository structure
+
+```text
 Neural-Networks-From-Scratch/
 │
 ├── 1-Introduction/
@@ -85,3 +91,8 @@ Neural-Networks-From-Scratch/
 │   └── Sentiment_Analysis.ipynb
 │
 └── README.md
+```
+
+## Contributing
+
+Corrections, reproducible examples, and explanations are welcome through issues or pull requests. Please include the notebook path, environment and steps to reproduce any reported problem.
