@@ -100,3 +100,11 @@ Corrections, reproducible examples, and explanations are welcome through issues 
 ## Verifying backpropagation
 
 Before training a from-scratch implementation, use a small deterministic batch and compare the analytical gradient of a scalar loss with a central finite difference, `(L(theta+h)-L(theta-h))/(2*h)`. Use float64, start with `h=1e-5`, and compare absolute as well as relative error. Disable stochastic layers while checking, avoid nondifferentiable points such as ReLU at zero, and repeat for representative weights and biases. A successful check is evidence for the tested configuration, not a proof of correctness for all inputs.
+
+## Runnable example
+
+With NumPy installed, run [`examples/gradient_check.py`](examples/gradient_check.py) from the repository root:
+
+```bash
+python examples/gradient_check.py
+```
