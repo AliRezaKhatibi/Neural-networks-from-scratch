@@ -4,94 +4,25 @@ This repository contains a collection of Jupyter Notebooks that cover the concep
 
 ---
 
-## **Table of Contents**
+## Notebook catalog
 
-### **1. Introduction**
-- **What_is_a_Neural_Network.ipynb:** Definition of neural networks and their applications.
-- **History_of_Neural_Networks.ipynb:** History and evolution of neural networks.
-- **Applications_of_Neural_Networks.ipynb:** Real-world applications of neural networks.
+| Track | Available notebooks |
+|---|---|
+| Introduction | [What is a Neural Network](1_Introduction/1_What_is_a_Neural_Network.ipynb) · [History of Neural Networks](1_Introduction/2_History_of_Neural_Networks.ipynb) · [Applications of Neural Networks](1_Introduction/3_Applications_of_Neural_Networks.ipynb) |
+| Basics | [Perceptron](2_Basics/1_Perceptron/Perceptron.ipynb) · [Activation Functions](2_Basics/2_Activation_Functions/Activation_Functions.ipynb) · [Gradient Descent](2_Basics/3_Gradient_Descent/Gradient_Descent.ipynb) |
+| Building blocks | [Forward Propagation](3_Building%20Blocks/1_Forward%20Propagation/Forward%20Propagation.ipynb) · [Backpropagation](3_Building%20Blocks/2_Backpropagation/Backpropagation.ipynb) · [Loss Functions](3_Building%20Blocks/3_Loss%20Functions/Loss%20Functions.ipynb) |
+| Implementations | [Simple Neural Network](4_Implementing%20Neural%20Networks/1_Simple_Neural_Network/Simple%20Neural%20Network.ipynb) · [Deep Neural Network](4_Implementing%20Neural%20Networks/2_Deep_Neural_Network/Deep%20Neural%20Network.ipynb) · [Convolutional Neural Network](4_Implementing%20Neural%20Networks/3_Convolutional_Neural_Network/Convolutional%20Neural%20Network.ipynb) |
 
-### **2. Basics**
-- **Perceptron.ipynb:** Implementation of a simple perceptron.
-- **Activation_Functions.ipynb:** Introduction and implementation of activation functions (Sigmoid, ReLU, Tanh).
-- **Gradient_Descent.ipynb:** Explanation and implementation of the Gradient Descent algorithm.
+Advanced topics and projects are currently marked [in progress](5_Advanced%20Topics/) and [in progress](6_Projects/), respectively. Notebook presence does not establish that all cells have been independently executed.
 
-### **3. Building Blocks**
-- **Forward_Propagation.ipynb:** Explanation and implementation of forward propagation.
-- **Backpropagation.ipynb:** Explanation and implementation of backpropagation.
-- **Loss_Functions.ipynb:** Introduction and implementation of loss functions (MSE, Cross-Entropy).
+## How to use
 
-### **4. Implementing Neural Networks**
-- **Simple_Neural_Network.ipynb:** Implementation of a simple neural network from scratch.
-- **Deep_Neural_Network.ipynb:** Implementation of a deep neural network.
-- **Convolutional_Neural_Network.ipynb:** Implementation of a convolutional neural network (CNN).
-
-### **5. Advanced Topics**
-- **Regularization.ipynb:** Regularization techniques such as Dropout and L2.
-- **Optimizers.ipynb:** Introduction to optimizers like Adam and RMSprop.
-- **Transfer_Learning.ipynb:** Explanation and implementation of transfer learning.
-
-### **6. Projects**
-- **MNIST_Classification.ipynb:** Classification of MNIST images using neural networks.
-- **Image_Style_Transfer.ipynb:** Image style transfer using neural networks.
-- **Sentiment_Analysis.ipynb:** Sentiment analysis of text using neural networks.
-
----
-
-## **How to Use**
-
-### **Prerequisites**
-To run the notebooks, you need to install the following libraries:
-- **Python 3.x**
-- **NumPy**
-- **Pandas**
-- **Matplotlib**
-- **TensorFlow/PyTorch**
-
-You can install the required libraries using the following command:
 ```bash
-python -m pip install jupyter numpy pandas matplotlib tensorflow torch
+python -m pip install jupyter numpy pandas matplotlib
+jupyter notebook
 ```
 
-Run `jupyter notebook` from the cloned repository and open the available notebooks. Check individual notebook imports before running them.
-
-## Documented repository structure
-
-```text
-Neural-Networks-From-Scratch/
-│
-├── 1-Introduction/
-│   ├── What_is_a_Neural_Network.ipynb
-│   ├── History_of_Neural_Networks.ipynb
-│   └── Applications_of_Neural_Networks.ipynb
-│
-├── 2-Basics/
-│   ├── Perceptron.ipynb
-│   ├── Activation_Functions.ipynb
-│   └── Gradient_Descent.ipynb
-│
-├── 3-Building_Blocks/
-│   ├── Forward_Propagation.ipynb
-│   ├── Backpropagation.ipynb
-│   └── Loss_Functions.ipynb
-│
-├── 4-Implementing_Neural_Networks/
-│   ├── Simple_Neural_Network.ipynb
-│   ├── Deep_Neural_Network.ipynb
-│   └── Convolutional_Neural_Network.ipynb
-│
-├── 5-Advanced_Topics/
-│   ├── Regularization.ipynb
-│   ├── Optimizers.ipynb
-│   └── Transfer_Learning.ipynb
-│
-├── 6-Projects/
-│   ├── MNIST_Classification.ipynb
-│   ├── Image_Style_Transfer.ipynb
-│   └── Sentiment_Analysis.ipynb
-│
-└── README.md
-```
+Open an available notebook and inspect its imports for any additional framework dependencies.
 
 ## Contributing
 
