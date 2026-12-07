@@ -96,3 +96,7 @@ Neural-Networks-From-Scratch/
 ## Contributing
 
 Corrections, reproducible examples, and explanations are welcome through issues or pull requests. Please include the notebook path, environment and steps to reproduce any reported problem.
+
+## Verifying backpropagation
+
+Before training a from-scratch implementation, use a small deterministic batch and compare the analytical gradient of a scalar loss with a central finite difference, `(L(theta+h)-L(theta-h))/(2*h)`. Use float64, start with `h=1e-5`, and compare absolute as well as relative error. Disable stochastic layers while checking, avoid nondifferentiable points such as ReLU at zero, and repeat for representative weights and biases. A successful check is evidence for the tested configuration, not a proof of correctness for all inputs.
