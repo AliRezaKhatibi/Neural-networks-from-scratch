@@ -18,6 +18,8 @@ Advanced topics and projects are currently marked [in progress](5_Advanced%20Top
 ## How to use
 
 ```bash
+git clone https://github.com/AliRezaKhatibi/Neural-networks-from-scratch.git
+cd Neural-networks-from-scratch
 python -m pip install jupyter numpy pandas matplotlib
 jupyter notebook
 ```
